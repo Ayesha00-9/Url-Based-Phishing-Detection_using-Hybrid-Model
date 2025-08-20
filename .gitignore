@@ -1,0 +1,28 @@
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+.venv/
+
+# VSCode settings
+.vscode/
+
+# Large data files (optional, if datasets are huge)
+datasets/
+
+# Trained models (optional, if they are large binary files)
+models/
+
+# Logs & temp
+*.log
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+
